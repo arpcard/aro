@@ -9,7 +9,7 @@
 
 Relationships carry the meaning of an ontology: they state how one term relates to another. CARD uses relationship types drawn from the [OBO Relations Ontology](https://obofoundry.org/ontology/ro.html) alongside types curated in the ARO itself, and these relationships drive CARD's curation rules, the organisation of Resistance Gene Identifier output, and how terms are displayed on the [CARD website](https://card.mcmaster.ca).
 
-The table below lists every relationship type that connects one ARO term to another in the public release, most used first.
+The table below lists every relationship type that connects one ARO term to another in the public release, most used first. Relationship types curated in CARD but not used between two ARO terms are not listed.
 
 | Relationship | Accession | Uses | Definition |
 |---|---|---|---|
@@ -56,13 +56,3 @@ The table below lists every relationship type that connects one ARO term to anot
 - [ArmR](https://card.mcmaster.ca/ontology/41121) ***indirectly_positively_regulates*** [MexAB-OprM](https://card.mcmaster.ca/ontology/36525)
 - [nalC](https://card.mcmaster.ca/ontology/37198) ***indirectly_negatively_regulates*** [MexAB-OprM](https://card.mcmaster.ca/ontology/36525)
 - [NfxB with mutations conferring antibiotic resistance](https://card.mcmaster.ca/ontology/37200) ***derepresses*** [MexCD-OprJ](https://card.mcmaster.ca/ontology/37177)
-
-## Relationship types used outside ARO-to-ARO links
-
-These types are curated in CARD but, in this release, only connect an ARO term to a term in another ontology, or two terms outside the ARO.
-
-| Relationship | Accession | Uses | Definition |
-|---|---|---|---|
-| *produces* | [RO:produces](https://card.mcmaster.ca/ontology/40658) | 7 | A produces b if some process that occurs_in a has_output b, where a and b are material entities. |
-| *stoichiometrically_homologous_to* | [ARO:2000005](https://card.mcmaster.ca/ontology/42081) | 2 | Homology that is defined by similarity with regard to selected stoichiometrical parameters. |
-| *structurally_homologous_to* | [ARO:2000006](https://card.mcmaster.ca/ontology/42069) | 1 | Homology that is defined by similarity with regard to selected structural parameters. |
