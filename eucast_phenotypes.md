@@ -15,8 +15,8 @@ Rows marked **Pre-release** are curated but not yet released: their accessions a
 
 | Phenotype | Accession | Status | Definition |
 |---|---|---|---|
-| non wild-type | [ARO:3004433](https://card.mcmaster.ca/ontology/41624) | **Revised** (definition, synonyms) | A phenotype where susceptibility to antibiotics differs from that of a susceptible reference. |
-| wild-type | [ARO:3004432](https://card.mcmaster.ca/ontology/41623) | **Revised** (definition, synonyms) | A phenotype where susceptibility to antibiotics is comparable to that of a susceptible reference. |
+| non wild-type | [ARO:3004433](https://card.mcmaster.ca/ontology/41624) | **Revised** (definition, synonyms) | An antimicrobial phenotype showing a phenotypically detectable acquired resistance mechanism to the agent in question, distinguishing the isolate from the wild-type population of its species. |
+| wild-type | [ARO:3004432](https://card.mcmaster.ca/ontology/41623) | **Revised** (definition, synonyms) | The natural or ancestral antimicrobial phenotype of a species for a given antimicrobial agent, in the absence of phenotypically detectable acquired resistance mechanisms to that agent. A wild-type isolate may be susceptible or resistant; a species with intrinsic resistance to an agent is resistant in its wild-type state. |
 | expected resistant phenotype | ARO:3009721 | **Pre-release** | A species-agent combination for which resistance is expected on the basis of observed prevalence, such that a susceptible result warrants confirmation. Expectation is based on epidemiology and does not by itself state whether the resistance is intrinsic or acquired. |
 | expected susceptible phenotype | ARO:3009722 | **Pre-release** | A species-agent combination for which susceptibility is expected on the basis of observed prevalence, such that a resistant result warrants confirmation. |
 
