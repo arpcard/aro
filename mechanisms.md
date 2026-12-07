@@ -27,9 +27,6 @@ Rows marked **Pre-release** are curated but not yet released: their accessions a
 | [reduced permeability to antibiotic](#reduced-permeability-to-antibiotic) | [ARO:3000244](https://card.mcmaster.ca/ontology/36383) | Released | Reduction in permeability to antibiotic, generally through reduced production of porins, can provide resistance. |
 | [resistance by absence](#resistance-by-absence) | [ARO:3003764](https://card.mcmaster.ca/ontology/40429) | **Revised** (definition) | Antibiotic resistance conferred by the absence or loss of function of a gene product whose presence is required for the antibiotic to reach or act upon its target. |
 | [resistance by host-dependent nutrient acquisition](#resistance-by-host-dependent-nutrient-acquisition) | [ARO:3007424](https://card.mcmaster.ca/ontology/46180) | Released | Resistance via uptake of host nutrients to bypass antibiotic mechanism. |
-| [antibiotic target deletion](#antibiotic-target-deletion) | ARO:3009712 | **Pre-release** | Loss of the antibiotic target from the cell, leaving the antibiotic without a binding partner, which results in antibiotic resistance. |
-| [resistance by absent antibiotic activation](#resistance-by-absent-antibiotic-activation) | ARO:3009714 | **Pre-release** | Loss of the enzyme that converts an antibiotic prodrug into its active form, so that the administered compound is never activated. |
-| [resistance by absent antibiotic import](#resistance-by-absent-antibiotic-import) | ARO:3009713 | **Pre-release** | Loss of the transport protein or uptake route by which an antibiotic enters the cell, preventing the antibiotic from reaching its target in sufficient concentration. |
 | [resistance by low target affinity](#resistance-by-low-target-affinity) | ARO:3009715 | **Pre-release** | Antibiotic resistance conferred by an antibiotic target that binds the antibiotic with low affinity as natively encoded, in the absence of mutation, enzymatic modification or replacement of that target. |
 
 Determinants reach a mechanism in two ways: a sub-mechanism refines it by *is_a*, while a gene, protein or gene family is tied to it by *participates_in*. Both are shown below.
@@ -156,9 +153,12 @@ Reduction in permeability to antibiotic, generally through reduced production of
 
 Antibiotic resistance conferred by the absence or loss of function of a gene product whose presence is required for the antibiotic to reach or act upon its target.
 
-| Term | Accession | Relationship |
-|---|---|---|
-| gene conferring resistance via absence | [ARO:3003768](https://card.mcmaster.ca/ontology/40439) | *participates_in* |
+| Term | Accession | Relationship | Status |
+|---|---|---|---|
+| antibiotic target deletion | ARO:3009712 | *is_a* | **Pre-release** |
+| resistance by absent antibiotic activation | ARO:3009714 | *is_a* | **Pre-release** |
+| resistance by absent antibiotic import | ARO:3009713 | *is_a* | **Pre-release** |
+| gene conferring resistance via absence | [ARO:3003768](https://card.mcmaster.ca/ontology/40439) | *participates_in* | Released |
 
 ## resistance by host-dependent nutrient acquisition
 
@@ -169,30 +169,6 @@ Resistance via uptake of host nutrients to bypass antibiotic mechanism.
 | Term | Accession | Relationship |
 |---|---|---|
 | protein(s) conferring resistance via host-dependent nutrient acquisition | [ARO:3007425](https://card.mcmaster.ca/ontology/46181) | *participates_in* |
-
-## antibiotic target deletion
-
-ARO:3009712 · **Pre-release**
-
-Loss of the antibiotic target from the cell, leaving the antibiotic without a binding partner, which results in antibiotic resistance.
-
-*No sub-terms are curated beneath this mechanism yet.*
-
-## resistance by absent antibiotic activation
-
-ARO:3009714 · **Pre-release**
-
-Loss of the enzyme that converts an antibiotic prodrug into its active form, so that the administered compound is never activated.
-
-*No sub-terms are curated beneath this mechanism yet.*
-
-## resistance by absent antibiotic import
-
-ARO:3009713 · **Pre-release**
-
-Loss of the transport protein or uptake route by which an antibiotic enters the cell, preventing the antibiotic from reaching its target in sufficient concentration.
-
-*No sub-terms are curated beneath this mechanism yet.*
 
 ## resistance by low target affinity
 

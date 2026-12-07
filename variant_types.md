@@ -24,7 +24,7 @@ Rows marked **Pre-release** are curated but not yet released: their accessions a
 | gene copy number variant detected | [NCIT:C189957](https://card.mcmaster.ca/ontology/48432) | Released | The gene has been detected in the query more than once. Paraphrased from the NCI Thesaurus. |
 | nucleotide variant detected in multi-copy gene | [ARO:3009572](https://card.mcmaster.ca/ontology/48433) | Released | The gene has been detected in the query more than once and at least one copy encodes a nucleotide variant. |
 | low frequency variant detected | [ARO:3009573](https://card.mcmaster.ca/ontology/48434) | Released | The sequencing reads support a mixed population, of which a fraction encode a nucleotide variant. |
-| combination of variant types | [ARO:3009574](https://card.mcmaster.ca/ontology/48435) | Released | A combination of variant types. |
+| combination of variants detected | [ARO:3009574](https://card.mcmaster.ca/ontology/48435) | **Revised** (name, definition) | Two or more variants have been detected in the query. The variants may be of the same variation type or of different variation types. |
 
 No new variant types have been curated since CARD 4.0.2.
 

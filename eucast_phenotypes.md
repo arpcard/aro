@@ -17,7 +17,7 @@ Rows marked **Pre-release** are curated but not yet released: their accessions a
 |---|---|---|---|
 | non wild-type | [ARO:3004433](https://card.mcmaster.ca/ontology/41624) | **Revised** (definition, synonyms) | A phenotype where susceptibility to antibiotics differs from that of a susceptible reference. |
 | wild-type | [ARO:3004432](https://card.mcmaster.ca/ontology/41623) | **Revised** (definition, synonyms) | A phenotype where susceptibility to antibiotics is comparable to that of a susceptible reference. |
-
-No new EUCAST phenotype terms have been curated since CARD 4.0.2.
+| expected resistant phenotype | ARO:3009721 | **Pre-release** | A species-agent combination for which resistance is expected on the basis of observed prevalence, such that a susceptible result warrants confirmation. Expectation is based on epidemiology and does not by itself state whether the resistance is intrinsic or acquired. |
+| expected susceptible phenotype | ARO:3009722 | **Pre-release** | A species-agent combination for which susceptibility is expected on the basis of observed prevalence, such that a resistant result warrants confirmation. |
 
 These terms describe what a susceptibility test reported, not why the organism behaves that way. The mechanism of resistance is curated separately; see [Resistance mechanisms in the ARO](mechanisms.md).

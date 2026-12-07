@@ -18,7 +18,7 @@ Rows marked **Pre-release** are curated but not yet released: their accessions a
 | [component of AMR genotypic or phenotypic terminology](#component-of-amr-genotypic-or-phenotypic-terminology) | [ARO:3000045](https://card.mcmaster.ca/ontology/36184) | 182 | Released |
 | [resistance-modifying agents](#resistance-modifying-agents) | [ARO:0000076](https://card.mcmaster.ca/ontology/35993) | 151 | Released |
 | [antibiotic target](#antibiotic-target) | [ARO:3000708](https://card.mcmaster.ca/ontology/37088) | 140 | Released |
-| [mechanism of antibiotic resistance](#mechanism-of-antibiotic-resistance) | [ARO:1000002](https://card.mcmaster.ca/ontology/36007) | 33 | Released |
+| [mechanism of antibiotic resistance](#mechanism-of-antibiotic-resistance) | [ARO:1000002](https://card.mcmaster.ca/ontology/36007) | 33 | **Revised** (definition) |
 | [antibiotic biosynthesis](#antibiotic-biosynthesis) | [ARO:3000082](https://card.mcmaster.ca/ontology/36221) | 17 | Released |
 
 Counts are non-obsolete ARO terms reachable by *is_a* alone. A term can sit beneath more than one branch, so the counts do not sum to the size of the ontology.
@@ -233,9 +233,9 @@ Its 30 immediate sub-branches:
 
 ## mechanism of antibiotic resistance
 
-[ARO:1000002](https://card.mcmaster.ca/ontology/36007) · 33 terms beneath it
+[ARO:1000002](https://card.mcmaster.ca/ontology/36007) · **Revised** (definition) · 33 terms beneath it
 
-Antibiotic resistance involves a diversity of biochemical, cellular, and genetic mechanisms.
+The biochemical, cellular or genetic means by which an organism resists the action of an antimicrobial agent. A mechanism describes how resistance works, not whether it is a property of the taxon or was acquired; the origin of resistance is described separately under ARO resistance origin type (ARO:3009716).
 
 Its 12 immediate sub-branches:
 

@@ -12,6 +12,7 @@ Several of the vocabularies described below were shaped by [AMRrules](https://do
 - [ARO Major branches](branches.md) — the seven top-level divisions of the ontology and what sits beneath each.
 - [ARO Resistance mechanisms](mechanisms.md) — the ways resistance is achieved, and the terms curated beneath each one.
 - [ARO EUCAST phenotypes](eucast_phenotypes.md) — the EUCAST vocabulary for describing a susceptibility testing result.
+- [ARO Resistance origin types](resistance_origin_types.md) — whether resistance is a property of the species or arose in a lineage, kept separate from mechanism.
 - [ARO Relationship types](relationships.md) — how terms are connected, with definitions and examples.
 - [ARO Variation types](variant_types.md) — the controlled vocabulary for reporting what a resistance gene annotation tool detected.
 <!-- help-desk:guide-end -->
@@ -23,7 +24,7 @@ Several of the vocabularies described below were shaped by [AMRrules](https://do
 
 **Last updated:** 7 December 2026
 
-The CARD curation team has added 48 ARO terms, revised 26 and deprecated 4 since CARD 4.0.2. They will appear in `aro.owl` and at [card.mcmaster.ca](https://card.mcmaster.ca) with the next release. The accessions are assigned and will not change, so they can be cited now, but names, definitions and placement may still be revised before release.
+The CARD curation team has added 55 ARO terms, revised 28 and deprecated 4 since CARD 4.0.2. They will appear in `aro.owl` and at [card.mcmaster.ca](https://card.mcmaster.ca) with the next release. The accessions are assigned and will not change, so they can be cited now, but names, definitions and placement may still be revised before release.
 
 [Pre-release ARO terms in full](prerelease.md) — every added term grouped by theme, with its classification and parent terms, every released term whose name, definition or synonyms have been revised, and every deprecated term with its replacement.
 <!-- help-desk:end -->

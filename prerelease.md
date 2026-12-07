@@ -6,7 +6,7 @@
 
 [Back to the ARO README](README.md)
 
-These are changes the CARD curation team has made to the ARO that are not yet in a public release: 48 terms added, 26 revised and 4 deprecated.
+These are changes the CARD curation team has made to the ARO that are not yet in a public release: 55 terms added, 28 revised and 4 deprecated.
 
 ## Added in the next release
 
@@ -131,9 +131,9 @@ Four new mechanisms of antibiotic resistance: loss of the antibiotic target itse
 
 | ARO accession | Term | Classification | Parent term (is_a) |
 |---|---|---|---|
-| ARO:3009712 | antibiotic target deletion |  | mechanism of antibiotic resistance (ARO:1000002) |
-| ARO:3009713 | resistance by absent antibiotic import |  | mechanism of antibiotic resistance (ARO:1000002) |
-| ARO:3009714 | resistance by absent antibiotic activation |  | mechanism of antibiotic resistance (ARO:1000002) |
+| ARO:3009712 | antibiotic target deletion |  | resistance by absence (ARO:3003764) |
+| ARO:3009713 | resistance by absent antibiotic import |  | resistance by absence (ARO:3003764) |
+| ARO:3009714 | resistance by absent antibiotic activation |  | resistance by absence (ARO:3003764) |
 | ARO:3009715 | resistance by low target affinity |  | mechanism of antibiotic resistance (ARO:1000002) |
 
 ### New Relationship Types
@@ -144,6 +144,27 @@ One new relationship type, for chemicals that share a common core scaffold and d
 |---|---|---|---|
 | ARO:3009711 | has_congener |  | ARO relationship type (ARO:3009193) |
 
+### Resistance Origin Terminology
+
+A new terminology vocabulary for the origin of resistance — whether it is a property of the taxon or arose in a lineage that did not previously exhibit it — kept separate from the mechanism by which resistance works. Acquired resistance is subdivided by whether the resistance was transferred horizontally or arose by mutation.
+
+| ARO accession | Term | Classification | Parent term (is_a) |
+|---|---|---|---|
+| ARO:3009716 | ARO resistance origin type |  | component of AMR genotypic or phenotypic terminology (ARO:3000045) |
+| ARO:3009717 | intrinsic resistance |  | ARO resistance origin type (ARO:3009716) |
+| ARO:3009718 | acquired resistance |  | ARO resistance origin type (ARO:3009716) |
+| ARO:3009719 | horizontally acquired resistance |  | acquired resistance (ARO:3009718) |
+| ARO:3009720 | mutationally acquired resistance |  | acquired resistance (ARO:3009718) |
+
+### EUCAST Expected Phenotypes
+
+Two EUCAST phenotype terms for species-agent combinations where a result is expected on the basis of observed prevalence, so that a contrary result warrants confirmation.
+
+| ARO accession | Term | Classification | Parent term (is_a) |
+|---|---|---|---|
+| ARO:3009721 | expected resistant phenotype |  | EUCAST antimicrobial phenotype (ARO:3004431) |
+| ARO:3009722 | expected susceptible phenotype |  | EUCAST antimicrobial phenotype (ARO:3004431) |
+
 ## Revised in the next release
 
 These terms are already in CARD 4.0.2 and keep their accessions, but their name, definition or synonyms have been changed in ongoing curation and the change will appear in the next release. Classification is not tracked here. A renamed term is shown with its new name; the released name is given alongside.
@@ -151,6 +172,7 @@ These terms are already in CARD 4.0.2 and keep their accessions, but their name,
 | ARO accession | Term | Revised | Change |
 |---|---|---|---|
 | ARO:0000001 | fluoroquinolone antibiotic | synonyms | synonym removed: *quinolone* |
+| ARO:1000002 | mechanism of antibiotic resistance | definition | definition revised |
 | ARO:3000079 | oxazolidinone antibiotic | definition | definition revised |
 | ARO:3001221 | josamycin | definition | definition revised |
 | ARO:3001224 | mycinamicin | definition | definition revised |
@@ -175,6 +197,7 @@ These terms are already in CARD 4.0.2 and keep their accessions, but their name,
 | ARO:3007749 | Salmonella enterica folP with mutation conferring resistance to sulfonamides | name, definition | was *Salmonella gallinarum folP with mutation conferring resistance to sulfonamides*; definition revised |
 | ARO:3009317 | benzimidazole antifungal | definition | definition revised |
 | ARO:3009567 | ARO variation type | name, synonyms | was *ARO variant type*; synonym added: *ARO variant type* |
+| ARO:3009574 | combination of variants detected | name, definition | was *combination of variant types*; definition revised |
 | NCIT:C85701 | broth microdilution method | name, definition, synonyms | was *macro broth dilution method*; synonym added: *micro broth dilution method*; definition revised |
 
 ## Deprecated in the next release
