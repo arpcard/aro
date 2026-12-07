@@ -20,9 +20,9 @@ The Antibiotic Resistance Ontology describes antibiotic resistance genes and mut
 
 **Last updated:** 7 December 2026
 
-The CARD curation team has added 48 ARO terms and deprecated 4 since CARD 4.0.2. They will appear in `aro.owl` and at [card.mcmaster.ca](https://card.mcmaster.ca) with the next release. The accessions are assigned and will not change, so they can be cited now, but names, definitions and placement may still be revised before release.
+The CARD curation team has added 48 ARO terms, revised 26 and deprecated 4 since CARD 4.0.2. They will appear in `aro.owl` and at [card.mcmaster.ca](https://card.mcmaster.ca) with the next release. The accessions are assigned and will not change, so they can be cited now, but names, definitions and placement may still be revised before release.
 
-[Pre-release ARO terms in full](prerelease.md) — every added term grouped by theme, with its classification and parent terms, and every deprecated term with its replacement.
+[Pre-release ARO terms in full](prerelease.md) — every added term grouped by theme, with its classification and parent terms, every released term whose name, definition or synonyms have been revised, and every deprecated term with its replacement.
 <!-- help-desk:end -->
 
 ## License

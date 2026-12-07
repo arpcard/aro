@@ -6,7 +6,7 @@
 
 [Back to the ARO README](README.md)
 
-These are changes the CARD curation team has made to the ARO that are not yet in a public release: 48 terms added and 4 deprecated.
+These are changes the CARD curation team has made to the ARO that are not yet in a public release: 48 terms added, 26 revised and 4 deprecated.
 
 ## Added in the next release
 
@@ -143,6 +143,39 @@ One new relationship type, for chemicals that share a common core scaffold and d
 | ARO accession | Term | Classification | Parent term (is_a) |
 |---|---|---|---|
 | ARO:3009711 | has_congener |  | ARO relationship type (ARO:3009193) |
+
+## Revised in the next release
+
+These terms are already in CARD 4.0.2 and keep their accessions, but their name, definition or synonyms have been changed in ongoing curation and the change will appear in the next release. Classification is not tracked here. A renamed term is shown with its new name; the released name is given alongside.
+
+| ARO accession | Term | Revised | Change |
+|---|---|---|---|
+| ARO:0000001 | fluoroquinolone antibiotic | synonyms | synonym removed: *quinolone* |
+| ARO:3000079 | oxazolidinone antibiotic | definition | definition revised |
+| ARO:3001221 | josamycin | definition | definition revised |
+| ARO:3001224 | mycinamicin | definition | definition revised |
+| ARO:3002669 | APH(2'')-Ig | definition | definition revised |
+| ARO:3003307 | Salmonella enterica gyrB conferring resistance to fluoroquinolones | name, definition | was *Salmonella serovars gyrB conferring resistance to fluoroquinolones*; definition revised |
+| ARO:3003317 | Salmonella enterica parE conferring resistance to fluoroquinolones | name, definition | was *Salmonella serovars parE conferring resistance to fluoroquinolones*; definition revised |
+| ARO:3003374 | Klebsiella aerogenes acrR with mutation conferring multidrug antibiotic resistance | name | was *Enterobacter aerogenes acrR with mutation conferring multidrug antibiotic resistance* |
+| ARO:3003383 | Salmonella enterica soxS with mutation conferring antibiotic resistance | name | was *Salmonella serovars soxS with mutation conferring antibiotic resistance* |
+| ARO:3003581 | Acinetobacter mutant Lpx gene conferring resistance to colistin | definition | definition revised |
+| ARO:3003585 | Klebsiella pneumoniae PhoP with mutation conferring antibiotic resistance to colistin | name | was *Klebsiella mutant PhoP conferring antibiotic resistance to colistin* |
+| ARO:3003764 | resistance by absence | definition | definition revised |
+| ARO:3003895 | Pseudomonas aeruginosa PhoP with mutation conferring resistance to colistin | name | was *Pseudomonas mutant PhoP conferring resistance to colistin* |
+| ARO:3003896 | Pseudomonas aeruginosa PhoQ with mutation conferring resistance to colistin | name | was *Pseudomonas mutant PhoQ conferring resistance to colistin* |
+| ARO:3003937 | Neisseria meningitidis PBP2 conferring resistance to beta-lactam | name, definition | was *Neisseria meningititis PBP2 conferring resistance to beta-lactam*; definition revised |
+| ARO:3003993 | capreomycin | definition | definition revised |
+| ARO:3004010 | cinoxacin | definition | definition revised |
+| ARO:3004097 | Streptococcus oralis cdsA with mutation conferring daptomycin resistance | name, definition | was *Streptococcus mitis CdsA with mutation conferring daptomycin resistance*; definition revised |
+| ARO:3004432 | wild-type | definition, synonyms | synonym added: *wildtype*; definition revised |
+| ARO:3004433 | non wild-type | definition, synonyms | synonym added: *nonwildtype*; definition revised |
+| ARO:3004858 | zoliflodacin | definition | definition revised |
+| ARO:3007181 | class A Mycobacterium tuberculosis beta-lactamase | name | was *class A Mycobacterium tuberculosis bla beta-lactamase* |
+| ARO:3007749 | Salmonella enterica folP with mutation conferring resistance to sulfonamides | name, definition | was *Salmonella gallinarum folP with mutation conferring resistance to sulfonamides*; definition revised |
+| ARO:3009317 | benzimidazole antifungal | definition | definition revised |
+| ARO:3009567 | ARO variation type | name, synonyms | was *ARO variant type*; synonym added: *ARO variant type* |
+| NCIT:C85701 | broth microdilution method | name, definition, synonyms | was *macro broth dilution method*; synonym added: *micro broth dilution method*; definition revised |
 
 ## Deprecated in the next release
 

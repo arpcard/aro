@@ -11,7 +11,7 @@ Every antibiotic resistance determinant in CARD is tied to the way it works: the
 
 Antibiotic resistance involves a diversity of biochemical, cellular, and genetic mechanisms.
 
-Rows marked **Pre-release** are curated but not yet released: their accessions are assigned and will not change, but names, definitions and placement may still be revised, and they have no page on the CARD website yet, so their accessions are shown as plain text. See [Pre-release ARO terms](prerelease.md) for the full list.
+Rows marked **Pre-release** are curated but not yet released: their accessions are assigned and will not change, but names, definitions and placement may still be revised, and they have no page on the CARD website yet, so their accessions are shown as plain text. Rows marked **Revised** are released terms whose name, definition or synonyms have changed in curation since CARD 4.0.2; they are shown here with their curated values. See [Pre-release ARO terms](prerelease.md) for the full list of both.
 
 | Mechanism | Accession | Status | Definition |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Rows marked **Pre-release** are curated but not yet released: their accessions a
 | [fungal copy number variation](#fungal-copy-number-variation) | [ARO:3009576](https://card.mcmaster.ca/ontology/48437) | Released | Fungi often replicate survival enhancing genes in response to external stressors. In response to antifungals, some fungi will upregulate genes that overwhelm a compounds effects or efficacy. These could include upregulations in cell wall building genes, efflux pumps etc. |
 | [modification to cell morphology](#modification-to-cell-morphology) | [ARO:3007115](https://card.mcmaster.ca/ontology/45691) | Released | Antibiotic-induced changes to cell morphology, including shape, volume and surface area, which decrease antibiotic susceptibility. |
 | [reduced permeability to antibiotic](#reduced-permeability-to-antibiotic) | [ARO:3000244](https://card.mcmaster.ca/ontology/36383) | Released | Reduction in permeability to antibiotic, generally through reduced production of porins, can provide resistance. |
-| [resistance by absence](#resistance-by-absence) | [ARO:3003764](https://card.mcmaster.ca/ontology/40429) | Released | Mechanism of antibiotic resistance conferred by deletion of gene (usually a porin). |
+| [resistance by absence](#resistance-by-absence) | [ARO:3003764](https://card.mcmaster.ca/ontology/40429) | **Revised** (definition) | Antibiotic resistance conferred by the absence or loss of function of a gene product whose presence is required for the antibiotic to reach or act upon its target. |
 | [resistance by host-dependent nutrient acquisition](#resistance-by-host-dependent-nutrient-acquisition) | [ARO:3007424](https://card.mcmaster.ca/ontology/46180) | Released | Resistance via uptake of host nutrients to bypass antibiotic mechanism. |
 | [antibiotic target deletion](#antibiotic-target-deletion) | ARO:3009712 | **Pre-release** | Loss of the antibiotic target from the cell, leaving the antibiotic without a binding partner, which results in antibiotic resistance. |
 | [resistance by absent antibiotic activation](#resistance-by-absent-antibiotic-activation) | ARO:3009714 | **Pre-release** | Loss of the enzyme that converts an antibiotic prodrug into its active form, so that the administered compound is never activated. |
@@ -152,9 +152,9 @@ Reduction in permeability to antibiotic, generally through reduced production of
 
 ## resistance by absence
 
-[ARO:3003764](https://card.mcmaster.ca/ontology/40429)
+[ARO:3003764](https://card.mcmaster.ca/ontology/40429) · **Revised** (definition)
 
-Mechanism of antibiotic resistance conferred by deletion of gene (usually a porin).
+Antibiotic resistance conferred by the absence or loss of function of a gene product whose presence is required for the antibiotic to reach or act upon its target.
 
 | Term | Accession | Relationship |
 |---|---|---|
