@@ -12,7 +12,7 @@ Several of the vocabularies described below were shaped by [AMRrules](https://do
 - [ARO Major branches](branches.md) — the seven top-level divisions of the ontology and what sits beneath each.
 - [ARO Resistance mechanisms](mechanisms.md) — the ways resistance is achieved, and the terms curated beneath each one.
 - [ARO EUCAST phenotypes](eucast_phenotypes.md) — the EUCAST vocabulary for describing a susceptibility testing result.
-- [ARO Resistance origin types](resistance_origin_types.md) — intrinsic or acquired, and whether acquired means horizontal transfer or mutation.
+- [ARO Resistance origin types](resistance_origin_types.md) — intrinsic or acquired, horizontal transfer, or mutation.
 - [ARO Relationship types](relationships.md) — how terms are connected, with definitions and examples.
 - [ARO Variation types](variant_types.md) — the controlled vocabulary for reporting what a resistance gene annotation tool detected.
 <!-- help-desk:guide-end -->
