@@ -25,7 +25,7 @@ Rows marked **Pre-release** are curated but not yet released: their accessions a
 | [fungal copy number variation](#fungal-copy-number-variation) | [ARO:3009576](https://card.mcmaster.ca/ontology/48437) | Released | Fungi often replicate survival enhancing genes in response to external stressors. In response to antifungals, some fungi will upregulate genes that overwhelm a compounds effects or efficacy. These could include upregulations in cell wall building genes, efflux pumps etc. |
 | [modification to cell morphology](#modification-to-cell-morphology) | [ARO:3007115](https://card.mcmaster.ca/ontology/45691) | Released | Antibiotic-induced changes to cell morphology, including shape, volume and surface area, which decrease antibiotic susceptibility. |
 | [reduced permeability to antibiotic](#reduced-permeability-to-antibiotic) | [ARO:3000244](https://card.mcmaster.ca/ontology/36383) | Released | Reduction in permeability to antibiotic, generally through reduced production of porins, can provide resistance. |
-| [resistance by absence](#resistance-by-absence) | [ARO:3003764](https://card.mcmaster.ca/ontology/40429) | **Revised** (definition) | Antibiotic resistance conferred by the absence or loss of function of a gene product whose presence is required for the antibiotic to reach or act upon its target. |
+| [resistance by absence](#resistance-by-absence) | [ARO:3003764](https://card.mcmaster.ca/ontology/40429) | **Revised** (definition) | Antibiotic resistance conferred by the absence or loss of function of a gene product that is required for the antibiotic to have its effect. |
 | [resistance by host-dependent nutrient acquisition](#resistance-by-host-dependent-nutrient-acquisition) | [ARO:3007424](https://card.mcmaster.ca/ontology/46180) | Released | Resistance via uptake of host nutrients to bypass antibiotic mechanism. |
 | [resistance by low target affinity](#resistance-by-low-target-affinity) | ARO:3009715 | **Pre-release** | Antibiotic resistance conferred by an antibiotic target that binds the antibiotic with low affinity as natively encoded, in the absence of mutation, enzymatic modification or replacement of that target. |
 
@@ -151,7 +151,7 @@ Reduction in permeability to antibiotic, generally through reduced production of
 
 [ARO:3003764](https://card.mcmaster.ca/ontology/40429) · **Revised** (definition)
 
-Antibiotic resistance conferred by the absence or loss of function of a gene product whose presence is required for the antibiotic to reach or act upon its target.
+Antibiotic resistance conferred by the absence or loss of function of a gene product that is required for the antibiotic to have its effect.
 
 | Term | Accession | Relationship | Status |
 |---|---|---|---|
