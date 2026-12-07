@@ -11,22 +11,26 @@ Every antibiotic resistance determinant in CARD is tied to the way it works: the
 
 Antibiotic resistance involves a diversity of biochemical, cellular, and genetic mechanisms.
 
-| Mechanism | Accession | Definition |
-|---|---|---|
-| [antibiotic efflux](#antibiotic-efflux) | [ARO:0010000](https://card.mcmaster.ca/ontology/36001) | Antibiotic resistance via the transport of antibiotics out of the cell. |
-| [antibiotic inactivation](#antibiotic-inactivation) | [ARO:0001004](https://card.mcmaster.ca/ontology/36000) | Enzymatic inactivation of antibiotic to confer drug resistance. |
-| [antibiotic target alteration](#antibiotic-target-alteration) | [ARO:0001001](https://card.mcmaster.ca/ontology/35997) | Mutational alteration or enzymatic modification of antibiotic target which results in antibiotic resistance. |
-| [antibiotic target overexpression](#antibiotic-target-overexpression) | [ARO:3007609](https://card.mcmaster.ca/ontology/46382) | Increased expression of an antibiotic target protein can overcome effective dose of an antibiotic, leading to reduced susceptibility. |
-| [antibiotic target protection](#antibiotic-target-protection) | [ARO:0001003](https://card.mcmaster.ca/ontology/35999) | Protection of antibiotic action target from antibiotic binding, which process will result in antibiotic resistance. |
-| [antibiotic target replacement](#antibiotic-target-replacement) | [ARO:0001002](https://card.mcmaster.ca/ontology/35998) | Replacement or substitution of antibiotic action target, which process will result in antibiotic resistance. |
-| [fungal aneuploidy](#fungal-aneuploidy) | [ARO:3009364](https://card.mcmaster.ca/ontology/48222) | Aneuploid states of fungal genomes can cause an increased presence of antifungal resistance conferring genes. |
-| [fungal copy number variation](#fungal-copy-number-variation) | [ARO:3009576](https://card.mcmaster.ca/ontology/48437) | Fungi often replicate survival enhancing genes in response to external stressors. In response to antifungals, some fungi will upregulate genes that overwhelm a compounds effects or efficacy. These could include upregulations in cell wall building genes, efflux pumps etc. |
-| [modification to cell morphology](#modification-to-cell-morphology) | [ARO:3007115](https://card.mcmaster.ca/ontology/45691) | Antibiotic-induced changes to cell morphology, including shape, volume and surface area, which decrease antibiotic susceptibility. |
-| [reduced permeability to antibiotic](#reduced-permeability-to-antibiotic) | [ARO:3000244](https://card.mcmaster.ca/ontology/36383) | Reduction in permeability to antibiotic, generally through reduced production of porins, can provide resistance. |
-| [resistance by absence](#resistance-by-absence) | [ARO:3003764](https://card.mcmaster.ca/ontology/40429) | Mechanism of antibiotic resistance conferred by deletion of gene (usually a porin). |
-| [resistance by host-dependent nutrient acquisition](#resistance-by-host-dependent-nutrient-acquisition) | [ARO:3007424](https://card.mcmaster.ca/ontology/46180) | Resistance via uptake of host nutrients to bypass antibiotic mechanism. |
+Rows marked **Pre-release** are curated but not yet released: their accessions are assigned and will not change, but names, definitions and placement may still be revised, and they have no page on the CARD website yet, so their accessions are shown as plain text. See [Pre-release ARO terms](prerelease.md) for the full list.
 
-No new resistance mechanisms have been curated since CARD 4.0.2.
+| Mechanism | Accession | Status | Definition |
+|---|---|---|---|
+| [antibiotic efflux](#antibiotic-efflux) | [ARO:0010000](https://card.mcmaster.ca/ontology/36001) | Released | Antibiotic resistance via the transport of antibiotics out of the cell. |
+| [antibiotic inactivation](#antibiotic-inactivation) | [ARO:0001004](https://card.mcmaster.ca/ontology/36000) | Released | Enzymatic inactivation of antibiotic to confer drug resistance. |
+| [antibiotic target alteration](#antibiotic-target-alteration) | [ARO:0001001](https://card.mcmaster.ca/ontology/35997) | Released | Mutational alteration or enzymatic modification of antibiotic target which results in antibiotic resistance. |
+| [antibiotic target overexpression](#antibiotic-target-overexpression) | [ARO:3007609](https://card.mcmaster.ca/ontology/46382) | Released | Increased expression of an antibiotic target protein can overcome effective dose of an antibiotic, leading to reduced susceptibility. |
+| [antibiotic target protection](#antibiotic-target-protection) | [ARO:0001003](https://card.mcmaster.ca/ontology/35999) | Released | Protection of antibiotic action target from antibiotic binding, which process will result in antibiotic resistance. |
+| [antibiotic target replacement](#antibiotic-target-replacement) | [ARO:0001002](https://card.mcmaster.ca/ontology/35998) | Released | Replacement or substitution of antibiotic action target, which process will result in antibiotic resistance. |
+| [fungal aneuploidy](#fungal-aneuploidy) | [ARO:3009364](https://card.mcmaster.ca/ontology/48222) | Released | Aneuploid states of fungal genomes can cause an increased presence of antifungal resistance conferring genes. |
+| [fungal copy number variation](#fungal-copy-number-variation) | [ARO:3009576](https://card.mcmaster.ca/ontology/48437) | Released | Fungi often replicate survival enhancing genes in response to external stressors. In response to antifungals, some fungi will upregulate genes that overwhelm a compounds effects or efficacy. These could include upregulations in cell wall building genes, efflux pumps etc. |
+| [modification to cell morphology](#modification-to-cell-morphology) | [ARO:3007115](https://card.mcmaster.ca/ontology/45691) | Released | Antibiotic-induced changes to cell morphology, including shape, volume and surface area, which decrease antibiotic susceptibility. |
+| [reduced permeability to antibiotic](#reduced-permeability-to-antibiotic) | [ARO:3000244](https://card.mcmaster.ca/ontology/36383) | Released | Reduction in permeability to antibiotic, generally through reduced production of porins, can provide resistance. |
+| [resistance by absence](#resistance-by-absence) | [ARO:3003764](https://card.mcmaster.ca/ontology/40429) | Released | Mechanism of antibiotic resistance conferred by deletion of gene (usually a porin). |
+| [resistance by host-dependent nutrient acquisition](#resistance-by-host-dependent-nutrient-acquisition) | [ARO:3007424](https://card.mcmaster.ca/ontology/46180) | Released | Resistance via uptake of host nutrients to bypass antibiotic mechanism. |
+| [antibiotic target deletion](#antibiotic-target-deletion) | ARO:3009712 | **Pre-release** | Loss of the antibiotic target from the cell, leaving the antibiotic without a binding partner, which results in antibiotic resistance. |
+| [resistance by absent antibiotic activation](#resistance-by-absent-antibiotic-activation) | ARO:3009714 | **Pre-release** | Loss of the enzyme that converts an antibiotic prodrug into its active form, so that the administered compound is never activated. |
+| [resistance by absent antibiotic import](#resistance-by-absent-antibiotic-import) | ARO:3009713 | **Pre-release** | Loss of the transport protein or uptake route by which an antibiotic enters the cell, preventing the antibiotic from reaching its target in sufficient concentration. |
+| [resistance by low target affinity](#resistance-by-low-target-affinity) | ARO:3009715 | **Pre-release** | Antibiotic resistance conferred by an antibiotic target that binds the antibiotic with low affinity as natively encoded, in the absence of mutation, enzymatic modification or replacement of that target. |
 
 Determinants reach a mechanism in two ways: a sub-mechanism refines it by *is_a*, while a gene, protein or gene family is tied to it by *participates_in*. Both are shown below.
 
@@ -165,3 +169,35 @@ Resistance via uptake of host nutrients to bypass antibiotic mechanism.
 | Term | Accession | Relationship |
 |---|---|---|
 | protein(s) conferring resistance via host-dependent nutrient acquisition | [ARO:3007425](https://card.mcmaster.ca/ontology/46181) | *participates_in* |
+
+## antibiotic target deletion
+
+ARO:3009712 · **Pre-release**
+
+Loss of the antibiotic target from the cell, leaving the antibiotic without a binding partner, which results in antibiotic resistance.
+
+*No sub-terms are curated beneath this mechanism yet.*
+
+## resistance by absent antibiotic activation
+
+ARO:3009714 · **Pre-release**
+
+Loss of the enzyme that converts an antibiotic prodrug into its active form, so that the administered compound is never activated.
+
+*No sub-terms are curated beneath this mechanism yet.*
+
+## resistance by absent antibiotic import
+
+ARO:3009713 · **Pre-release**
+
+Loss of the transport protein or uptake route by which an antibiotic enters the cell, preventing the antibiotic from reaching its target in sufficient concentration.
+
+*No sub-terms are curated beneath this mechanism yet.*
+
+## resistance by low target affinity
+
+ARO:3009715 · **Pre-release**
+
+Antibiotic resistance conferred by an antibiotic target that binds the antibiotic with low affinity as natively encoded, in the absence of mutation, enzymatic modification or replacement of that target.
+
+*No sub-terms are curated beneath this mechanism yet.*
