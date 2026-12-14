@@ -12,8 +12,6 @@ These are changes the CARD curation team has made to the ARO that are not yet in
 
 The ARO accessions below are assigned and will not change, so they can be cited now, but names, definitions and placement may still be revised before release.
 
-[[TOC]]
-
 ### New Drug Classes
 
 Five new top-level drug classes: quinolone antibiotics as a class in their own right, macrolactone antibiotics (with macrodiolides beneath them), depsipeptide antibiotics, and the saskemycins, a new family of cationic glycolipid antibiotics.
