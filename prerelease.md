@@ -6,7 +6,7 @@
 
 [Back to the ARO README](README.md)
 
-These are changes the CARD curation team has made to the ARO that are not yet in a public release: 56 terms added, 28 revised and 4 deprecated.
+These are changes the CARD curation team has made to the ARO that are not yet in a public release: 59 terms added, 30 revised and 4 deprecated.
 
 ## Added in the next release
 
@@ -125,6 +125,16 @@ Sorfequiline, a second-generation diarylquinoline active against Mycobacterium t
 | ARO:3009702 | deoxynybomycin | Antibiotic | nybomycin-like antibiotic (ARO:3007157) |
 | ARO:3009706 | saskemycin | Antibiotic | saskemycin antibiotic (ARO:3009705) |
 
+### Species-Specific Resistance Mutations
+
+Three species-specific mutation terms: point mutations in the 23S rRNA of Campylobacter jejuni that confer resistance to azithromycin or to telithromycin, and point mutations in gyrA of Neisseria gonorrhoeae that confer resistance to gepotidacin.
+
+| ARO accession | Term | Classification | Parent term (is_a) |
+|---|---|---|---|
+| ARO:3009724 | Campylobacter jejuni 23S rRNA with mutation conferring resistance to azithromycin |  | 23S rRNA with mutation conferring resistance to macrolide antibiotics (ARO:3004125) |
+| ARO:3009725 | Campylobacter jejuni 23S rRNA with mutation conferring resistance to telithromycin |  | 23S rRNA with mutation conferring resistance to macrolide antibiotics (ARO:3004125) |
+| ARO:3009726 | Neisseria gonorrhoeae gyrA mutation conferring resistance to gepotidacin |  | Neisseria gonorrhoeae gyrA with mutations conferring resistance to fluoroquinolones (ARO:3003928) |
+
 ### New Resistance Mechanisms
 
 Four new mechanisms of antibiotic resistance: loss of the antibiotic target itself, loss of the transport route by which the antibiotic enters the cell, loss of the enzyme that converts an antibiotic prodrug to its active form, and a target that binds the antibiotic with low affinity as natively encoded.
@@ -189,10 +199,12 @@ These terms are already in CARD 4.0.2 and keep their accessions, but their name,
 | ARO:3003896 | Pseudomonas aeruginosa PhoQ with mutation conferring resistance to colistin | name | was *Pseudomonas mutant PhoQ conferring resistance to colistin* |
 | ARO:3003937 | Neisseria meningitidis PBP2 conferring resistance to beta-lactam | name, definition | was *Neisseria meningititis PBP2 conferring resistance to beta-lactam*; definition revised |
 | ARO:3003993 | capreomycin | definition | definition revised |
+| ARO:3003997 | amoxicillin-clavulanic acid | synonyms | synonym added: *amoxicillin-clavulate* |
 | ARO:3004010 | cinoxacin | definition | definition revised |
 | ARO:3004097 | Streptococcus oralis cdsA with mutation conferring daptomycin resistance | name, definition | was *Streptococcus mitis CdsA with mutation conferring daptomycin resistance*; definition revised |
 | ARO:3004432 | wild-type | definition, synonyms | synonym added: *wildtype*; definition revised |
 | ARO:3004433 | non wild-type | definition, synonyms | synonym added: *nonwildtype*; definition revised |
+| ARO:3004546 | Campylobacter jejuni 23S rRNA with mutation conferring resistance to erythromycin | definition | definition revised |
 | ARO:3004858 | zoliflodacin | definition | definition revised |
 | ARO:3007181 | class A Mycobacterium tuberculosis beta-lactamase | name | was *class A Mycobacterium tuberculosis bla beta-lactamase* |
 | ARO:3007749 | Salmonella enterica folP with mutation conferring resistance to sulfonamides | name, definition | was *Salmonella gallinarum folP with mutation conferring resistance to sulfonamides*; definition revised |
