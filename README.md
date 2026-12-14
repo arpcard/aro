@@ -24,7 +24,7 @@ Several of the vocabularies described below were shaped by [AMRrules](https://do
 
 **Last updated:** 14 December 2026
 
-The CARD curation team has added 55 ARO terms, revised 28 and deprecated 4 since CARD 4.0.2. They will appear in `aro.owl` and at [card.mcmaster.ca](https://card.mcmaster.ca) with the next release. The accessions are assigned and will not change, so they can be cited now, but names, definitions and placement may still be revised before release.
+The CARD curation team has added 56 ARO terms, revised 28 and deprecated 4 since CARD 4.0.2. They will appear in `aro.owl` and at [card.mcmaster.ca](https://card.mcmaster.ca) with the next release. The accessions are assigned and will not change, so they can be cited now, but names, definitions and placement may still be revised before release.
 
 [Pre-release ARO terms in full](prerelease.md) — every added term grouped by theme, with its classification and parent terms, every released term whose name, definition or synonyms have been revised, and every deprecated term with its replacement.
 <!-- help-desk:end -->

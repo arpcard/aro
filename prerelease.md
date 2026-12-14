@@ -6,7 +6,7 @@
 
 [Back to the ARO README](README.md)
 
-These are changes the CARD curation team has made to the ARO that are not yet in a public release: 55 terms added, 28 revised and 4 deprecated.
+These are changes the CARD curation team has made to the ARO that are not yet in a public release: 56 terms added, 28 revised and 4 deprecated.
 
 ## Added in the next release
 
@@ -138,11 +138,12 @@ Four new mechanisms of antibiotic resistance: loss of the antibiotic target itse
 
 ### New Relationship Types
 
-One new relationship type, for chemicals that share a common core scaffold and differ only in peripheral substitution, such that they are conventionally treated as members of the same structural family.
+Two new relationship types: one for chemicals that share a common core scaffold and differ only in peripheral substitution, such that they are conventionally treated as members of the same structural family, and one linking a predictive model, software tool or rule set to the antibiotics for which it can predict resistance from data about a sample, without asserting that any organism is resistant.
 
 | ARO accession | Term | Classification | Parent term (is_a) |
 |---|---|---|---|
 | ARO:3009711 | has_congener |  | ARO relationship type (ARO:3009193) |
+| ARO:3009723 | predicts_resistance_to_antibiotic |  | ARO relationship type (ARO:3009193) |
 
 ### Resistance Origin Terminology
 
