@@ -8,6 +8,27 @@
 
 These are changes the CARD curation team has made to the ARO that are not yet in a public release: 59 terms added, 30 revised and 4 deprecated.
 
+## Contents
+
+- [Added in the next release](#added-in-the-next-release)
+  - [New Drug Classes](#new-drug-classes)
+  - [Aminoglycoside Sub-Classes](#aminoglycoside-sub-classes)
+  - [Macrolide Sub-Classes](#macrolide-sub-classes)
+  - [Peptide Antibiotic Sub-Classes](#peptide-antibiotic-sub-classes)
+  - [Lasso Peptide Classes](#lasso-peptide-classes)
+  - [Class I Lasso Peptides](#class-i-lasso-peptides)
+  - [Class II Lasso Peptides](#class-ii-lasso-peptides)
+  - [Depsipeptide and Nonribosomal Peptide Antibiotics](#depsipeptide-and-nonribosomal-peptide-antibiotics)
+  - [Oxazolidinones](#oxazolidinones)
+  - [Other New Antibiotics](#other-new-antibiotics)
+  - [Species-Specific Resistance Mutations](#species-specific-resistance-mutations)
+  - [New Resistance Mechanisms](#new-resistance-mechanisms)
+  - [New Relationship Types](#new-relationship-types)
+  - [Resistance Origin Terminology](#resistance-origin-terminology)
+  - [EUCAST Expected Phenotypes](#eucast-expected-phenotypes)
+- [Revised in the next release](#revised-in-the-next-release)
+- [Deprecated in the next release](#deprecated-in-the-next-release)
+
 ## Added in the next release
 
 The ARO accessions below are assigned and will not change, so they can be cited now, but names, definitions and placement may still be revised before release.
